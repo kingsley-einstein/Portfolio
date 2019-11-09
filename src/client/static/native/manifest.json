@@ -1,0 +1,16 @@
+{
+  "name": "Kingsley Victor",
+  "short_name": "Kingsley Victor",
+  "background_color": "orange",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "orange",
+  "description": "Kingsley Victor's Portfolio App",
+  "icons": [
+    {
+      "type": "image/png",
+      "sizes": "144x144",
+      "src": "/img/icon.png"
+    }
+  ]
+}
